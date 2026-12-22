@@ -20,7 +20,7 @@ FROM hadolint/hadolint:v2.16.1-alpine AS dockerfile-lint
 FROM registry.k8s.io/kustomize/kustomize:v5.8.3 AS kustomize
 FROM hashicorp/terraform:1.17.3 AS terraform
 FROM koalaman/shellcheck:v0.12.0 AS shellcheck
-FROM mstruebing/editorconfig-checker:4.0.2 AS editorconfig-checker
+FROM mstruebing/editorconfig-checker:4.1.0 AS editorconfig-checker
 FROM mvdan/shfmt:v3.15.0 AS shfmt
 FROM rhysd/actionlint:1.7.12 AS actionlint
 FROM scalameta/scalafmt:v3.11.5 AS scalafmt
